@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RihanHussen - Personal Portfolio">
+  <title>RihanHussen | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <a href="#about" class="logo">RH</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+      ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#hobbies">Hobbies</a>
+    </nav>
+  </header>
+
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main>
+
+    <!-- HERO / ABOUT -->
+    <section id="about" class="section hero">
+
+      <div class="hero-content">
+
+        <span class="badge" id="branchBadge"></span>
+
+        <p class="eyebrow">HELLO, I'M</p>
+
+        <h1 id="name"></h1>
+
+        <p class="bio" id="bio"></p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            View Projects
+          </a>
+
+          <a href="#hobbies" class="btn btn-secondary">
+            My Hobbies
+          </a>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section">
+
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I USE</p>
+
+        <h2>Skills & Tools</h2>
+
+        <p>
+          Technologies and tools I am learning and using.
+        </p>
+      </div>
+
+      <div class="skills-grid" id="skillsList"></div>
+
+    </section>
+
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section">
+
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'VE BUILT</p>
+
+        <h2>Projects</h2>
+
+        <p>
+          A few projects and experiments from my learning journey.
+        </p>
+      </div>
+
+      <div class="projects-grid" id="projectsList"></div>
+
+    </section>
+
+
+    <!-- ================= HOBBIES ================= -->
+    <section id="hobbies" class="section">
+
+      <div class="section-heading">
+        <p class="eyebrow">OUTSIDE CODE</p>
+
+        <h2>Hobbies & Interests</h2>
+
+        <p>
+          Things I enjoy when I am not coding.
+        </p>
+      </div>
+
+
+      <div class="hobbies-grid" id="hobbiesList"></div>
+
+
+      <!-- ADD HOBBY -->
+      <div class="add-hobby">
+
+        <label for="hobbyInput">
+          Add a hobby
+        </label>
+
+        <div class="hobby-form">
+
+          <input
+            type="text"
+            id="hobbyInput"
+            placeholder="Example: 🎸 Guitar"
+            maxlength="40"
+          >
+
+          <button
+            type="button"
+            class="btn btn-primary"
+            id="addHobbyBtn"
+          >
+            + Add Hobby
+          </button>
+
+        </div>
+
+        <p class="form-note">
+          Type an emoji and hobby name, then click the button.
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+
+    <div>
+      <strong id="footerName"></strong>
+
+      <p>
+        Built with plain HTML, CSS & JavaScript.
+      </p>
+    </div>
+
+    <div class="social-links">
+
+      <a
+        id="githubLink"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub ↗
+      </a>
+
+      <a
+        id="linkedinLink"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn ↗
+      </a>
+
+    </div>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
