@@ -2,7 +2,7 @@
 // STUDENTS: EDIT ONLY INSIDE THE QUOTES "" BELOW!
 // =========================================================================
 
-const MY_NAME = "Your Name";
+const MY_NAME = "Rihan";
 const MY_BRANCH = "1st Year Engineering Student";
 const MY_BIO = "Curious builder who loves solving problems, learning new tech, and creating cool projects.";
 
